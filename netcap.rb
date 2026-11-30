@@ -5,13 +5,13 @@
 class Netcap < Formula
   desc "A framework for secure and scalable network traffic analysis"
   homepage "https://github.com/dreadl0ck/netcap"
-  version "0.16.16"
+  version "0.16.17"
   depends_on :macos
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dreadl0ck/netcap/releases/download/v0.16.16/netcap-v0.16.16-darwin-arm64.tar.gz"
-      sha256 "0526d8cbffa1c7f7a0746b8cf104f2ba29bae3d5926364fb9387ea46043001ac"
+      url "https://github.com/dreadl0ck/netcap/releases/download/v0.16.17/netcap-v0.16.17-darwin-arm64.tar.gz"
+      sha256 "6d64489a8b940ae607236ea5c9713abac40a6ff572627cf103c562acb75a8119"
 
       def install
         odie "Netcap DPI requires macOS 26 or newer; use the nodpi archive on macOS 15" if MacOS.version < :tahoe
